@@ -1,0 +1,2 @@
+# Player manipulation
+* /trust
