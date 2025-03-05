@@ -20,12 +20,12 @@ Usage:
 /c
 -- Print name and index of each player
 for index, player in pairs(game.players) do
-game.print(player.name .. " has index " .. index)
+ game.print(player.name .. " has index " .. index)
 end
 
 --Print numbers 1 2 3 4 5
 for i = 1, 5, 1 do
-game.print(i)
+ game.print(i)
 end
 ```
 ##  Player
@@ -59,8 +59,8 @@ Usage:
 ```
 /c 
 game.print("Global message")
-force.print("Message visible only for south players")
-player.print("Message visible only for TheBigZet.")
+force.print("Message visible only for the players belonging to the given force")
+player.print("Message visible only for the given player.")
 ```
 
 # Player manipulation
